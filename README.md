@@ -1,6 +1,6 @@
 # Uncertainty-Aware Chest X-ray Diagnosis
+## A Segmentation-Guided and Uncertainty-Aware Deep Learning Framework with Retrieval-Augmented Generation for Chest X-ray Classification and Clinical Report Generation
 
-A segmentation-guided and uncertainty-aware deep learning framework for automated chest X-ray classification and clinical report generation.
 
 The proposed framework integrates a pretrained DenseNet121 backbone, lung segmentation, segmentation-guided attention, dual-head classification, and evidential deep learning to estimate predictive uncertainty.
 
@@ -10,7 +10,7 @@ The system is designed as a clinical decision-support research prototype, with h
 
 ## System Architecture
 
-![System Architecture](assets/architecture.png)
+![System Architecture](/dual_head.jpeg)
 
 ## Key Features
 
